@@ -15,6 +15,8 @@
 * Veias Pulmonares
 * Atrio Esquerdo
 
+
+
 #### Artérias e VEias
 * Veias possuem válvulas unidirecionais,
 * Veias possuem maior calibre que artérias,
@@ -25,3 +27,17 @@
 * Transportam sangue das arteríolas para as vênulas.
 * Espessura de uma célula.
 * Poros - passagem de gases (02, CO2), sais e água do/para o tecido.
+
+## Pressão sanguínea - Como medir?
+
+### Métodos Diretos - Invasivos
+
+* Sensores extravasculares
+* Sensores intravasculares
+
+### Pressão sanguínea - Como medir?
+
+* Métodos Indiretos
+* Auscultação
+* Oscilometria
+* Ultrasônico
